@@ -1,0 +1,146 @@
+%------------------------
+% Resume Template (Customized for Vinay Kondaveeti)
+%------------------------
+
+\documentclass[a4paper,20pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.53in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.45in}
+\addtolength{\textheight}{1in}
+
+\raggedright
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+
+% Section style
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large
+}{}{0em}{}[\titlerule \vspace{-6pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------
+%%%%%% RESUME STARTS HERE %%%%%%
+\begin{document}
+
+%----------HEADER-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+  \textbf{\LARGE KONDAVEETI V V VINAY BABU} & Email: \href{mailto:vinaykondaveeti99@gmail.com}{vinaykondaveeti99@gmail.com} \\
+  Software Engineer & Mobile: +91-7569712428 \\
+  \href{https://www.linkedin.com/in/vinay-kondaveeti-1b7924219/}{LinkedIn} \quad | \quad
+  \href{https://github.com/Vinay0k9}{GitHub}
+\end{tabular*}
+
+%-----------EDUCATION-----------------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Seshadri Rao Gudlavalleru Engineering College}{}
+    {B.Tech in Computer Science and Engineering -- CGPA: 9.5}{2020 -- 2024}
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \resumeItem{\textbf{Frontend:} Angular, TypeScript, HTML, CSS, Angular Material}
+  \resumeItem{\textbf{Backend:} Node.js, Express.js, REST APIs}
+  \resumeItem{\textbf{Databases:} PostgreSQL, Oracle (PL/SQL), MySQL}
+  \resumeItem{\textbf{Cloud \& Tools:} Microsoft Azure, Git, Postman, Linux, SIT, UAT}
+  \resumeItem{\textbf{Domain:} Fintech, Payment Systems, KYC, Billing \& Invoicing, Report Generation}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Sterling Software Private Limited (Subsidiary of CAMS)}{}
+  {Software Engineer}{June 2024 -- Present}
+
+\resumeItemListStart
+  \resumeItem{Contributed to \textbf{CamsPay fintech platform} handling large-scale payment processing and merchant management.}
+  \resumeItem{Built \textbf{Merchant Onboarding System} with KYC, document upload, settlement, and sub-biller configurations.}
+  \resumeItem{Designed and developed \textbf{REST APIs} using Node.js and Express.js with secure validations.}
+  \resumeItem{Worked with \textbf{PostgreSQL and Oracle} for high-volume transactional data.}
+  \resumeItem{Developed \textbf{Merchant Dashboard} with advanced filters and operational controls.}
+  \resumeItem{Implemented \textbf{billing and invoicing system} supporting multiple payment modes (UPI, CC, DC, NB).}
+  \resumeItem{Processed \textbf{5L+ daily transactions} and generated reports/invoices efficiently.}
+  \resumeItem{Built \textbf{PDF report generation} system (30K+ records) using Node.js streams.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeItem{\textbf{Merchant Onboarding System (Fintech Platform)} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL, PL/SQL}}
+\resumeItemListStart
+  \resumeItem{Developed a scalable \textbf{Merchant Onboarding platform} handling complete lifecycle of merchant registration.}
+  \resumeItem{Implemented \textbf{KYC workflows}, document uploads, settlement account setup, and bank detail configurations.}
+  \resumeItem{Built secure modules for \textbf{checksum generation, encryption key and IV creation} for merchant integrations.}
+  \resumeItem{Designed \textbf{sub-biller architecture} where each merchant can have multiple sub-billers and products like NB, UPI, UPI AutoPay, CC, DC, NACH, IMPS.}
+\resumeItemListEnd
+
+\resumeItem{\textbf{Billing \& Invoicing Engine (High Volume Processing)} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL, PL/SQL}}
+\resumeItemListStart
+  \resumeItem{Developed a complex \textbf{billing engine} supporting multiple pricing models including \textbf{flat, percentage, min-max, volume-based, and amount-based slabs} at subbiller and product levels for multiple merchnants}
+  \resumeItem{Processed \textbf{5+ lakh daily transactions} (UPI, UPI AutoPay, etc.) for billing calculations.}
+  \resumeItem{Implemented \textbf{PL/SQL stored procedures} for high-performance computation of billing and charges.}
+  \resumeItem{Executed \textbf{monthly billing for 300+ merchants} using automated cron jobs and batch processing.}
+  \resumeItem{Generated \textbf{summary reports, MIS reports, and invoices} with high efficiency and accuracy.}
+\resumeItemListEnd
+
+\resumeItem{\textbf{Merchant Dashboard \& Reporting System} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL}}
+\resumeItemListStart
+  \resumeItem{Developed modules for \textbf{rejection report generation, bank configuration, and status check APIs}.}
+  \resumeItem{Built a high-performance reporting system enabling download of \textbf{30K+ rejection records as ZIP (PDFs)} within \textbf{100–120 seconds}.}
+  \resumeItem{Implemented scalable APIs for real-time \textbf{transaction status tracking and reporting}.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS-----------------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeItem{Microsoft Certified: Azure Developer Associate}
+  \resumeItem{Udemy – Angular Complete Guide (Angular, TypeScript, RxJS)}
+  \resumeItem{Udemy – Node.js, Express, MongoDB \& REST APIs}
+  \resumeItem{Coursera – Server-side Development with Node.js}
+\resumeSubHeadingListEnd
+
+%-----------AWARDS-----------------
+\section{Awards \& Achievements}
+\resumeSubHeadingListStart
+  \resumeItem{President, \textbf{SRGEC Ideathon} – Led a technical club organizing innovation-driven events.}
+  \resumeItem{Led a team in a \textbf{National-level Hackathon} and secured a winning position.}
+\resumeSubHeadingListEnd
+
+\end{document}
