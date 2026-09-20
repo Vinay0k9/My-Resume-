@@ -70,11 +70,11 @@
 %-----------SKILLS-----------------
 \section{Technical Skills}
 \resumeSubHeadingListStart
-  \resumeItem{\textbf{Frontend:} Angular, TypeScript, HTML, CSS, Angular Material}
-  \resumeItem{\textbf{Backend:} Node.js, Express.js, REST APIs}
-  \resumeItem{\textbf{Databases:} PostgreSQL, Oracle (PL/SQL), MySQL}
-  \resumeItem{\textbf{Cloud \& Tools:} Microsoft Azure, Git, Postman, Linux, SIT, UAT}
-  \resumeItem{\textbf{Domain:} Fintech, Payment Systems, KYC, Billing \& Invoicing, Report Generation}
+  \resumeItem{\textbf{Frontend:} Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Angular Material, RxJS, Reactive Forms}
+  \resumeItem{\textbf{Backend:} Node.js, Python, Express.js, REST APIs, JWT Authentication, Middleware, API Integration, Async Programming}
+  \resumeItem{\textbf{Databases:} PostgreSQL, Oracle, PL/SQL, MySQL, SQL, Stored Procedures, Functions, Query Optimization}
+  \resumeItem{\textbf{Cloud \& DevOps:} Microsoft Azure, Git, GitHub, Linux}
+  \resumeItem{\textbf{Tools:} Postman, VS Code, npm, Swagger/OpenAPI}
 \resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------------
