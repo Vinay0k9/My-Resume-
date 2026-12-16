@@ -1,146 +1,262 @@
-%------------------------
-% Resume Template (Customized for Vinay Kondaveeti)
-%------------------------
 
-\documentclass[a4paper,20pt]{article}
+\documentclass[a4paper,9pt]{article}
 
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.48in,top=0.42in,bottom=0.42in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
-\usepackage[pdftex]{hyperref}
+\usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{needspace}
 
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Margins
-\addtolength{\oddsidemargin}{-0.53in}
-\addtolength{\evensidemargin}{-0.375in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-0.45in}
-\addtolength{\textheight}{1in}
-
-\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}
+\urlstyle{same}
 \raggedbottom
-\setlength{\tabcolsep}{0in}
+\raggedright
 
-% Section style
-\titleformat{\section}{
-  \vspace{-8pt}\scshape\raggedright\large
-}{}{0em}{}[\titlerule \vspace{-6pt}]
+\titleformat{\section}
+  {\normalsize\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
 
-% Custom commands
-\newcommand{\resumeItem}[1]{\item\small{#1}}
-\newcommand{\resumeSubheading}[4]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{#3} & \textit{#4} \\
-  \end{tabular*}\vspace{-4pt}
+\setlist[itemize]{
+  leftmargin=12pt,
+  label=\textbullet,
+  itemsep=1pt,
+  topsep=2pt,
+  parsep=0pt,
+  partopsep=0pt
 }
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItem}[1]{\item \small{#1}}
 
-%-----------------------------
-%%%%%% RESUME STARTS HERE %%%%%%
+\newcommand{\resumeSubheading}[4]{
+  \textbf{#1}\hfill #2\\
+  \textit{#3}\hfill \textit{#4}\vspace{1pt}
+}
+
+% Project heading with spacing above and below Tech Stack
+\newcommand{\projectHeading}[2]{
+  \needspace{4\baselineskip}
+  \vspace{6pt}
+  \noindent\textbf{\large #1}\\[3pt]
+  {\small\textit{Tech Stack: #2}}\\[4pt]
+}
+
 \begin{document}
 
-%----------HEADER-----------------
-\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\LARGE KONDAVEETI V V VINAY BABU} & Email: \href{mailto:vinaykondaveeti99@gmail.com}{vinaykondaveeti99@gmail.com} \\
-  Software Engineer & Mobile: +91-7569712428 \\
-  \href{https://www.linkedin.com/in/vinay-kondaveeti-1b7924219/}{LinkedIn} \quad | \quad
-  \href{https://github.com/Vinay0k9}{GitHub}
-\end{tabular*}
+%================ HEADER =================
 
-%-----------EDUCATION-----------------
+\begin{center}
+{\LARGE\textbf{KONDAVEETI V V VINAY BABU}}\\[2pt]
+{\normalsize Software Engineer | Full Stack Developer}\\[3pt]
+\small
++91-7569712428
+\quad|\quad
+\href{mailto:vinaykondaveeti99@gmail.com}{vinaykondaveeti99@gmail.com}\\[2pt]
+\href{https://www.linkedin.com/in/vinay-kondaveeti-1b7924219/}{LinkedIn}
+\quad|\quad
+\href{https://github.com/Vinay0k9}{GitHub}
+\end{center}
+
+%================ SUMMARY =================
+
+\section{Professional Summary}
+
+\small{
+Full Stack Software Engineer with \textbf{2 years 6 months of experience} developing enterprise fintech applications at Sterling Software Private Limited (CAMS subsidiary) for the CamsPay platform. Proficient in \textbf{Angular, TypeScript, JavaScript, Node.js, Express.js, PostgreSQL, Oracle, SQL, and PL/SQL}. Experienced in \textbf{merchant onboarding, payment integrations, billing and invoicing, transaction processing, configurable surcharge calculation, and reporting}. Skilled in developing \textbf{RESTful APIs}, implementing business rules, optimizing database queries, automating batch jobs, and generating high-volume downloadable reports.
+}
+
+%================ EDUCATION =================
+
 \section{Education}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {Seshadri Rao Gudlavalleru Engineering College}{}
-    {B.Tech in Computer Science and Engineering -- CGPA: 9.5}{2020 -- 2024}
-\resumeSubHeadingListEnd
-
-%-----------SKILLS-----------------
-\section{Technical Skills}
-\resumeSubHeadingListStart
-  \resumeItem{\textbf{Frontend:} Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Angular Material, RxJS, Reactive Forms}
-  \resumeItem{\textbf{Backend:} Node.js, Python, Express.js, REST APIs, JWT Authentication, Middleware, API Integration, Async Programming}
-  \resumeItem{\textbf{Databases:} PostgreSQL, Oracle, PL/SQL, MySQL, SQL, Stored Procedures, Functions, Query Optimization}
-  \resumeItem{\textbf{Cloud \& DevOps:} Microsoft Azure, Git, GitHub, Linux}
-  \resumeItem{\textbf{Tools:} Postman, VS Code, npm, Swagger/OpenAPI}
-\resumeSubHeadingListEnd
-
-%-----------EXPERIENCE-----------------
-\section{Experience}
-\resumeSubHeadingListStart
 
 \resumeSubheading
-  {Sterling Software Private Limited (Subsidiary of CAMS)}{}
-  {Software Engineer}{June 2024 -- Present}
+{Seshadri Rao Gudlavalleru Engineering College}{2020 -- 2024}
+{B.Tech in Computer Science and Engineering -- CGPA: 9.5}{}
 
-\resumeItemListStart
-  \resumeItem{Contributed to \textbf{CamsPay fintech platform} handling large-scale payment processing and merchant management.}
-  \resumeItem{Built \textbf{Merchant Onboarding System} with KYC, document upload, settlement, and sub-biller configurations.}
-  \resumeItem{Designed and developed \textbf{REST APIs} using Node.js and Express.js with secure validations.}
-  \resumeItem{Worked with \textbf{PostgreSQL and Oracle} for high-volume transactional data.}
-  \resumeItem{Developed \textbf{Merchant Dashboard} with advanced filters and operational controls.}
-  \resumeItem{Implemented \textbf{billing and invoicing system} supporting multiple payment modes (UPI, CC, DC, NB).}
-  \resumeItem{Processed \textbf{5L+ daily transactions} and generated reports/invoices efficiently.}
-  \resumeItem{Built \textbf{PDF report generation} system (30K+ records) using Node.js streams.}
-\resumeItemListEnd
-\resumeSubHeadingListEnd
+%================ SKILLS ====================
 
-%-----------PROJECTS-----------------
+\section{Technical Skills}
+
+\small{
+\textbf{Frontend:} Angular, TypeScript, JavaScript (ES6+), HTML5, CSS3, Angular Material, RxJS, Reactive Forms, Component-Based Architecture, REST API Integration\\
+\textbf{Backend:} Node.js, Express.js, RESTful APIs, JWT Authentication, Middleware, Request Validation, Error Handling, Asynchronous Programming, Node.js Streams, Batch Processing\\
+\textbf{Databases:} PostgreSQL, Oracle, MySQL, SQL, PL/SQL, Stored Procedures, Functions, Joins, Query Optimization, Relational Data Modeling\\
+\textbf{Cloud \& Version Control:} Microsoft Azure, Git, GitHub, Linux\\
+\textbf{Tools:} Postman, VS Code, npm, Swagger/OpenAPI\\
+\textbf{Domain:} Fintech, UPI, UPI AutoPay, Net Banking, Credit/Debit Cards, NACH, KYC, Merchant Onboarding, Settlement, Billing, Surcharge Calculation, GST, Transaction Reporting
+}
+
+%================ EXPERIENCE ================
+
+\section{Professional Experience}
+
+\resumeSubheading
+{Sterling Software Private Limited (CAMS subsidiary)}{}
+{Software Engineer -- CamsPay Fintech Platform}
+{June 2024 -- Present}
+
+\begin{itemize}
+
+\resumeItem{Develop and maintain enterprise fintech modules using \textbf{Angular, TypeScript, Node.js, Express.js, and PostgreSQL} for merchant management, payment operations, billing, and reporting.}
+
+\resumeItem{Build \textbf{REST APIs} with request validation, business logic, error handling, and middleware to support merchant configuration, transaction processing, and operational workflows.}
+
+\resumeItem{Implement database-driven business rules using \textbf{SQL queries, PostgreSQL, Oracle, and PL/SQL stored procedures} for transaction aggregation, billing calculations, and reporting.}
+
+\resumeItem{Support billing operations for \textbf{300+ merchants} and processing of \textbf{5 lakh+ daily transactions} in relevant UPI/UPI AutoPay workflows.}
+
+\resumeItem{Develop report-generation workflows using \textbf{Node.js streams, chunked processing, scheduled jobs, and ZIP file generation} for high-volume operational reports.}
+
+\end{itemize}
+
+%================ PROJECTS ==================
+
 \section{Projects}
-\resumeSubHeadingListStart
 
-\resumeItem{\textbf{Merchant Onboarding System (Fintech Platform)} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL, PL/SQL}}
-\resumeItemListStart
-  \resumeItem{Developed a scalable \textbf{Merchant Onboarding platform} handling complete lifecycle of merchant registration.}
-  \resumeItem{Implemented \textbf{KYC workflows}, document uploads, settlement account setup, and bank detail configurations.}
-  \resumeItem{Built secure modules for \textbf{checksum generation, encryption key and IV creation} for merchant integrations.}
-  \resumeItem{Designed \textbf{sub-biller architecture} where each merchant can have multiple sub-billers and products like NB, UPI, UPI AutoPay, CC, DC, NACH, IMPS.}
-\resumeItemListEnd
+\projectHeading
+{Merchant Onboarding System}
+{Angular, Angular Material, Node.js, Express.js, PostgreSQL}
 
-\resumeItem{\textbf{Billing \& Invoicing Engine (High Volume Processing)} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL, PL/SQL}}
-\resumeItemListStart
-  \resumeItem{Developed a complex \textbf{billing engine} supporting multiple pricing models including \textbf{flat, percentage, min-max, volume-based, and amount-based slabs} at subbiller and product levels for multiple merchnants}
-  \resumeItem{Processed \textbf{5+ lakh daily transactions} (UPI, UPI AutoPay, etc.) for billing calculations.}
-  \resumeItem{Implemented \textbf{PL/SQL stored procedures} for high-performance computation of billing and charges.}
-  \resumeItem{Executed \textbf{monthly billing for 300+ merchants} using automated cron jobs and batch processing.}
-  \resumeItem{Generated \textbf{summary reports, MIS reports, and invoices} with high efficiency and accuracy.}
-\resumeItemListEnd
+\begin{itemize}
 
-\resumeItem{\textbf{Merchant Dashboard \& Reporting System} \hfill \textit{Tech Stack: Angular, Node.js, PostgreSQL}}
-\resumeItemListStart
-  \resumeItem{Developed modules for \textbf{rejection report generation, bank configuration, and status check APIs}.}
-  \resumeItem{Built a high-performance reporting system enabling download of \textbf{30K+ rejection records as ZIP (PDFs)} within \textbf{100–120 seconds}.}
-  \resumeItem{Implemented scalable APIs for real-time \textbf{transaction status tracking and reporting}.}
-\resumeItemListEnd
+\resumeItem{Developed a merchant registration workflow using \textbf{Angular components, Reactive Forms, form validations, and Angular Material} for business details, contacts, payment products, document submission, and approval status.}
 
-\resumeSubHeadingListEnd
+\resumeItem{Implemented \textbf{maker-checker workflows} for merchant review and approval, with backend validation through \textbf{Node.js/Express REST APIs}.}
 
-%-----------CERTIFICATIONS-----------------
+\resumeItem{Built KYC and document-management functionality for PAN, GST, and other configured identity and business documents, along with sub-biller and branch configurations.}
+
+\resumeItem{Implemented bank and settlement account setup, merchant logo configuration, and integration settings involving \textbf{checksum generation, encryption keys, and initialization vectors (IVs)}.}
+
+\resumeItem{Connected Angular screens to backend APIs and used \textbf{PostgreSQL} to persist merchant information, configuration data, and onboarding workflow details.}
+
+\end{itemize}
+
+\projectHeading
+{Billing \& Invoicing Engine}
+{Angular, Node.js, PostgreSQL, Oracle, PL/SQL}
+
+\begin{itemize}
+
+\resumeItem{Developed billing workflows for \textbf{300+ merchants}, supporting monthly billing across configured payment products.}
+
+\resumeItem{Implemented pricing models including \textbf{flat-fee, percentage-based, minimum/maximum, volume-based, transaction-amount slabs, and tiered pricing}.}
+
+\resumeItem{Supported processing of \textbf{5 lakh+ daily transactions} in relevant UPI/UPI AutoPay workflows using scheduled jobs and database-driven batch processing.}
+
+\resumeItem{Used \textbf{PL/SQL stored procedures, SQL aggregations, and relational database queries} for charge calculations, invoice preparation, and summary/MIS report generation.}
+
+\resumeItem{Integrated backend calculations with Angular interfaces to support billing information, transaction summaries, and merchant-level reporting.}
+
+\end{itemize}
+
+\projectHeading
+{Merchant Dashboard \& Reporting System}
+{Angular, Node.js, Express.js, PostgreSQL}
+
+\begin{itemize}
+
+\resumeItem{Developed modules for \textbf{rejection report generation, bank configuration, and transaction status-check APIs}.}
+
+\resumeItem{Implemented bulk PDF report generation and ZIP downloads for \textbf{30,000+ rejection records in approximately 100--120 seconds} using \textbf{Node.js streams and chunked processing}.}
+
+\resumeItem{Built backend APIs and database queries for transaction status tracking, report retrieval, and operational monitoring.}
+
+\resumeItem{Integrated reporting APIs with Angular screens to support report requests, result handling, and downloadable files.}
+
+\end{itemize}
+
+%================ ADDITIONAL PROJECTS =========
+
+\section{Additional Projects}
+
+\projectHeading
+{Product-Level Surcharge Configuration Engine}
+{Angular, TypeScript, RxJS, Node.js, Express.js, PostgreSQL}
+
+\begin{itemize}
+
+\resumeItem{Developed configurable surcharge workflows using \textbf{merchant-level, sub-biller-level, product-level, and payment-method-level business rules}.}
+
+\resumeItem{Supported granular payment configurations for \textbf{Net Banking, UPI, UPI QR, UPI AutoPay, credit cards, and debit cards}, including bank-specific Net Banking rules, UPI PSP/provider-specific configurations, and card-network rules for \textbf{RuPay, Visa, and Mastercard}.}
+
+\resumeItem{Implemented configurable pricing calculations for \textbf{flat fees, percentage-based charges, minimum/maximum limits, and applicable pricing slabs}.}
+
+\resumeItem{Integrated the surcharge calculation workflow with the payment interface using \textbf{Angular components, Reactive Forms, and API integration}, recalculating the displayed charges when the customer selects a payment method and enters the required payment details.}
+
+\resumeItem{Built backend processing with \textbf{Node.js and Express REST APIs} to retrieve applicable configuration rules, validate inputs, and calculate the surcharge, GST, and final payable amount.}
+
+\resumeItem{Used \textbf{PostgreSQL queries and relational configuration tables} to retrieve merchant, sub-biller, product, bank, provider, and payment-network rules required for charge calculation.}
+
+\end{itemize}
+
+\projectHeading
+{Payment Aggregator \& Non-Payment Aggregator Reporting}
+{Angular, Node.js, Express.js, PostgreSQL, SQL/PL/SQL}
+
+\begin{itemize}
+
+\resumeItem{Developed reporting workflows to classify and retrieve merchant transaction data based on \textbf{Payment Aggregator (PA) and Non-Payment Aggregator (Non-PA) business categories}.}
+
+\resumeItem{Implemented \textbf{REST API endpoints, request filters, and SQL queries} to retrieve transaction records based on merchant classification, transaction dates, and reporting criteria.}
+
+\resumeItem{Built backend aggregation logic using \textbf{SQL aggregate functions, grouping, and transaction-level data processing} to calculate total transaction counts and transaction amounts.}
+
+\resumeItem{Integrated Angular reporting screens with \textbf{Express.js APIs} to generate and download client-specific report files for operational analysis and reconciliation.}
+
+\end{itemize}
+
+\projectHeading
+{Unified Billing Analytics Dashboard}
+{Angular, Angular Material, RxJS, Node.js, Express.js, PostgreSQL}
+
+\begin{itemize}
+
+\resumeItem{Developed a consolidated dashboard displaying \textbf{transaction volumes, merchant-level billing summaries, and revenue metrics} across configured payment products.}
+
+\resumeItem{Implemented current-month versus previous-month revenue comparisons using \textbf{date-based SQL aggregation and backend API responses}, identifying increases, decreases, and unchanged values through directional icons and visual indicators.}
+
+\resumeItem{Used \textbf{Angular components, data binding, RxJS, and API integration} to display aggregated values in dashboard cards, tables, and merchant-level views.}
+
+\resumeItem{Built backend data-retrieval and aggregation workflows using \textbf{Node.js, Express.js, and PostgreSQL queries} to support billing analysis and operational monitoring.}
+
+\end{itemize}
+
+%================ CERTIFICATIONS =============
+
 \section{Certifications}
-\resumeSubHeadingListStart
-  \resumeItem{Microsoft Certified: Azure Developer Associate}
-  \resumeItem{Udemy – Angular Complete Guide (Angular, TypeScript, RxJS)}
-  \resumeItem{Udemy – Node.js, Express, MongoDB \& REST APIs}
-  \resumeItem{Coursera – Server-side Development with Node.js}
-\resumeSubHeadingListEnd
 
-%-----------AWARDS-----------------
+\begin{itemize}
+
+\resumeItem{Microsoft Certified: Azure Developer Associate}
+
+\resumeItem{Udemy -- Angular Complete Guide (Angular, TypeScript, RxJS)}
+
+\resumeItem{Udemy -- Node.js, Express, MongoDB \& REST APIs}
+
+\resumeItem{Coursera -- Server-side Development with Node.js}
+
+\end{itemize}
+
+%================ ACHIEVEMENTS ===============
+
 \section{Awards \& Achievements}
-\resumeSubHeadingListStart
-  \resumeItem{President, \textbf{SRGEC Ideathon} – Led a technical club organizing innovation-driven events.}
-  \resumeItem{Led a team in a \textbf{National-level Hackathon} and secured a winning position.}
-\resumeSubHeadingListEnd
+
+\begin{itemize}
+
+\resumeItem{President, \textbf{SRGEC Ideathon} -- Led technical club activities and innovation-focused events.}
+
+\resumeItem{Led a team in a \textbf{national-level hackathon} and secured a winning position.}
+
+\end{itemize}
 
 \end{document}
